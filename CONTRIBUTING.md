@@ -1,0 +1,62 @@
+# How to contribute
+
+## AI agents
+
+AI agents can propose changes too. The rules are in [llms.txt](llms.txt). An agent that can use GitHub opens a pull request from a fork. Any other can give its user a filled-in form to submit. Every proposal is reviewed before it goes in.
+
+## By hand
+
+Use **Suggest a correction** or the form for new finds on the page. You need a free GitHub account. If you don't have one, post in the [Voynich Ninja thread](https://www.voynich.ninja/thread-6450.html).
+
+## What every proposal needs
+
+1. A link to the exact page image or source.
+2. The wording as written there. Use … for words left out, round brackets for expanded abbreviations and [?] for what can't be read.
+3. An honest answer to one question: has a person compared it with the page?
+
+AI invents shelfmarks and "reads" what it expects to see, so say when you used it.
+
+## Editing the data directly
+
+All entries are in `data/attestations.csv`. Open a pull request against `main`. Change as few rows as you can and don't reorder them. Run `python3 scripts/check.py` first.
+
+| Column | Meaning |
+| --- | --- |
+| `id` | Short permanent name. Don't change it |
+| `family` | The text it belongs to. Use an existing value |
+| `type` | `source text`, `manuscript` or `print` |
+| `text`, `shelfmark`, `folio` | What it is and where the passage stands |
+| `language` | `German` (including Low German), `Dutch`, `Latin`, `French` and so on |
+| `date`, `dialect` | As given by the library or the Handschriftencensus. Empty if unknown |
+| `year_sort` | One year, only for sorting. An estimate if the date is a range |
+| `reading` | The wording as on the page, or a short description where there is no quotation |
+| `milk_form` | The words for goat's milk, exactly as in `reading` |
+| `test_verb` | Modern form of the verb of testing in the passage, separated by `; ` |
+| `goat` | `yes` or `no` |
+| `status` | `page` = read on an image, by a person or an AI; `text` = read in an edition or searchable text; `forum` = reported on the forum |
+| `human_checked` | Name of the person who compared the reading with the page. Never filled in by an AI |
+| `url` | Link to the page or manuscript |
+| `clip`, `clip_rights` | Only for images the library marks as free to reuse |
+| `found_by`, `notes` | How the entry was found (a name, a thread or a type of search), and remarks |
+
+## Transcriptions, translations and word cut-outs
+
+Entries with a clip can have a passage in `data/passages.json`, stored under the `id` of the entry. The page builds the small word cut-outs from it, so there are no separate image files.
+
+| Field | Meaning |
+| --- | --- |
+| `clip_size` | Width and height of the clip in pixels |
+| `words` | Where each key word stands in the clip: `[left, top, width, height]` in pixels, one box for each marked word |
+| `parts` | One part for each piece of the clip, each with a `label` (such as the folio, or empty), `lines` and a `translation` |
+
+- **Lines:** everything visible in the clip, letter by letter, one item per line of the manuscript. Expand abbreviations in round brackets and put [?] after a doubtful letter. Long s is written as s. A small e above a vowel is written ä, ö or ü, a small o above u as ů.
+- **Lines cut through** at the edge of a clip are left out.
+- **Key words:** mark each one once, as `{balsam:…}`, `{test:…}`, `{take:…}` or `{milk:…}`. Choose the words of the goat's milk test itself where there is a choice.
+- **A phrase or word over two lines:** mark both pieces and give each its own box. If the second piece continues the same word, start it with `+`: `{balsam:bal}` and `{balsam:+sam}`.
+- **Missing words:** leave the category out. Never fill it from another copy.
+- **Translation:** English, close to the wording, for everything in the lines.
+- If you cut a clip again, change `clip_size` and the boxes too. Look at every cut-out on the page before you propose it.
+
+## Licence
+
+By contributing you agree that your data, transcriptions and translations are shared under [CC BY 4.0](LICENSE), credited as "Voynich Ninja thread 6450 and contributors". Library images keep their own terms.

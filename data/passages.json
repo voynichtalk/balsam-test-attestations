@@ -1,0 +1,743 @@
+{
+ "penn-ljs-437": {
+  "clip_size": [460, 270],
+  "words": {
+   "balsam": [[330, 118, 98, 40]],
+   "test": [[361, 4, 74, 38], [14, 52, 78, 32]],
+   "milk": [[161, 154, 153, 42]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "¶ Quida(m) auct(or)es d(icu)nt · q(uod) sic {test:disc(er)}",
+     "{test:+nitur} · quia si ponat(ur) in stili pu(n)c",
+     "to (et) ascendat(ur) ard(et) si(mi)l(ite)r terebe(n)ti(n)a",
+     "Diascor(ides) dicit q(uod) si gutta {balsam:a[?]pobal(sami)}",
+     "ponatur in {milk:lacte cap(ri)no} lac coa",
+     "gulat(ur) (et) gutta descendit ad fu(n)du(m)",
+     "S(ed) m(u)lta su(n)t alia coagula(n)c(ia)"
+    ],
+    "translation": "¶ Some authors say that it is told apart like this: if it is put on the point of a stylus and lit, it burns. Terebinth does the same. Dioscorides says that if a drop of opobalsam is put in goat’s milk, the milk curdles and the drop sinks to the bottom. But there are many other things that curdle."
+   }
+  ]
+ },
+ "munich-clm-28531": {
+  "clip_size": [1089, 317],
+  "words": {
+   "balsam": [[612, 112, 248, 72]],
+   "test": [[770, 2, 214, 48]],
+   "milk": [[86, 180, 296, 62]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "tine . Quida(m) autores dicu(n)t q(uod) sic {test:discernit(ur)} q(uia)",
+     "si ponat(ur) i(n) stili pu(n)cta (et) acce(n)dat(ur) ardet similit(er) (et) terbe(n)",
+     "tina · dy(ascorides) · dicit q(uod) si gutta {balsam:oppobalsami} ponat(ur) in",
+     "{milk:lacte caprino} lac coagulat(ur) (et) gutta descendit ad",
+     "fu(n)du(m) Sed s(un)t multa alia coagula(n)tia ¶ Alij dicu(n)t q(uod)"
+    ],
+    "translation": "… Some authors say that it is told apart like this: if it is put on the point of a stylus and lit, it burns. Terebinth does the same. Dioscorides says that if a drop of opobalsam is put in goat’s milk, the milk curdles and the drop sinks to the bottom. But there are many other things that curdle. ¶ Others say that …"
+   }
+  ]
+ },
+ "munich-cgm-38": {
+  "clip_size": [703, 705],
+  "words": {
+   "balsam": [[332, 380, 190, 50]],
+   "test": [[291, 105, 202, 51]],
+   "take": [[8, 382, 242, 50]],
+   "milk": [[486, 430, 182, 62], [8, 485, 136, 58]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "ez zů therebinten zaher. Nu",
+     "sprechent etleich man schull",
+     "balsem also {test:bewären} · wer in",
+     "vor an einem griffel tů · vnd",
+     "in an zündet · so print er ab(er)",
+     "daz tů[?]t ein therebinten zaher",
+     "auch · ¶ · Dyascorides spricht",
+     "{take:nem man} dez {balsam:balsemz} einen",
+     "tropfen vnd tu in in {milk:gaizzein}",
+     "{milk:milch} so gerinn si zehant · vn(d)",
+     "der balsem tropf vall ze pode(n)",
+     "Aber ez sind vil ding die dev",
+     "milch rennen. ¶ Der balsem"
+    ],
+    "translation": "… it with terebinth resin. Now some say that balsam should be tested like this: if someone puts it on the tip of a stylus and lights it, it burns. But a drop of terebinth resin does that too. ¶ Dioscorides says: if one takes a drop of the balsam and puts it in goat’s milk, the milk curdles at once and the drop of balsam falls to the bottom. But there are many things that curdle milk. ¶ The balsam …"
+   }
+  ]
+ },
+ "munich-cgm-8414": {
+  "clip_size": [977, 1097],
+  "words": {
+   "balsam": [[564, 548, 220, 94]],
+   "test": [[150, 185, 196, 82]],
+   "take": [[192, 562, 276, 66]],
+   "milk": [[670, 654, 228, 90], [32, 724, 164, 84]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "ez zü cherebinten zaher ¶ Nü",
+     "sprechent ettleich / man sol balsam",
+     "also {test:bewern} / wer in vörn an einen",
+     "griffel tü / vnd in an czündet So",
+     "prinn er / Aber das tuet ein chere",
+     "bint zaher auch ¶ Diascorides",
+     "sp(ri)cht / {take:nem man} des {balsam:balsams} ainen",
+     "tropfen vnd tü in in ein {milk:gaissein}",
+     "{milk:milich} si gerynn zü hant vnd der",
+     "balsam troph vall zu podem ab(er)",
+     "ez sind vil ding die di milich",
+     "rennen ¶ Der balsam ist geluar"
+    ],
+    "translation": "… it with terebinth resin. ¶ Now some say that balsam should be tested like this: if someone puts it on the tip of a stylus and lights it, it burns. But terebinth resin does that too. ¶ Dioscorides says: if one takes a drop of the balsam and puts it in goat’s milk, the milk curdles at once and the drop of balsam falls to the bottom. But there are many things that curdle milk. ¶ Balsam is yellow …"
+   }
+  ]
+ },
+ "munich-cgm-268": {
+  "clip_size": [1109, 240],
+  "words": {
+   "balsam": [[370, 104, 166, 46]],
+   "test": [[86, 20, 132, 42]],
+   "take": [[112, 106, 204, 46]],
+   "milk": [[70, 150, 246, 54]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "also {test:wewärn} Wer in vorn an einen grifell tue Vnd in an zünd",
+     "so prynn er Aber das tut ein cherubintin zaher auch Dyascorides [?]",
+     "spricht {take:Nem man} des {balsam:Ballsams} einen tropffenn Vnd tue in in",
+     "ein {milk:gaissein milch} Si gerynn zu hant Vnd der Ballsam tropff",
+     "vall ze podem Aber es sind vil ding Die di milch rennent Der"
+    ],
+    "translation": "… be tested like this: if someone puts it on the tip of a stylus and lights it, it burns. But terebinth resin does that too. Dioscorides says: if one takes a drop of the balsam and puts it in goat’s milk, the milk curdles at once and the drop of balsam falls to the bottom. But there are many things that curdle milk. The …"
+   }
+  ]
+ },
+ "gottingen-sub-4-cod-ms-hist-nat-88": {
+  "clip_size": [868, 660],
+  "words": {
+   "balsam": [[680, 350, 184, 96]],
+   "test": [[226, 66, 240, 60]],
+   "take": [[368, 360, 212, 52]],
+   "milk": [[594, 488, 198, 54], [18, 532, 166, 76]]
+  },
+  "parts": [
+   {
+    "label": "f. 158ra",
+    "lines": [
+     "Nü sprechent ettleich ma(n) schull",
+     "balsam {test:bewarm[?]} wer in vor",
+     "an aine(m) griffel tue vnd in an",
+     "zündet so prinn er ab(er) das tüet",
+     "ein cherebinte(n) zach(er) auch Dyas",
+     "corides spricht {take:nem ma(n)} des {balsam:balsa(m)s}"
+    ],
+    "translation": "Now some say that balsam should be tested: if someone puts it on the tip of a stylus and lights it, it burns. But terebinth resin does that too. Dioscorides says: if one takes of the balsam"
+   },
+   {
+    "label": "f. 158rb",
+    "lines": [
+     "ain tropfen vn(d) tue in In {milk:gaizzein}",
+     "{milk:milich} si gerinn zehant d(er) bal",
+     "sam ist geluar vn(d) gar lautter"
+    ],
+    "translation": "a drop and puts it in goat’s milk, the milk curdles at once. Balsam is yellow and very clear …"
+   }
+  ]
+ },
+ "heidelberg-cpg-286": {
+  "clip_size": [443, 509],
+  "words": {
+   "balsam": [[72, 280, 118, 40]],
+   "test": [[131, 78, 93, 38]],
+   "take": [[276, 240, 126, 36]],
+   "milk": [[242, 304, 182, 62]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "zů cherebinth(i)n zeher ¶ Nu",
+     "sprechent ettlich · man süll bal",
+     "sam also {test:bewern} · Wer in vornen",
+     "an ainen grifel tü · vnd in an",
+     "zundet · so brinn er · aber dz tůt",
+     "ain Cherebinth(i)n zeher auch ·",
+     "Dyascorides spricht · {take:Nem man}",
+     "des {balsam:Balsams} ainen tropfen ·",
+     "vnd tü Jn in ain {milk:gaissin milich} ·",
+     "sy gerinn zehand · vnd der",
+     "Balsam tropf vall zebodem ·",
+     "aber es sind vil ding · die die",
+     "milch rennent ¶ Der Balsam"
+    ],
+    "translation": "… with terebinth resin. ¶ Now some say that balsam should be tested like this: if someone puts it on the tip of a stylus and lights it, it burns. But terebinth resin does that too. Dioscorides says: if one takes a drop of the balsam and puts it in goat’s milk, the milk curdles at once and the drop of balsam falls to the bottom. But there are many things that curdle milk. ¶ The balsam …"
+   }
+  ]
+ },
+ "munich-cgm-249": {
+  "clip_size": [561, 375],
+  "words": {
+   "balsam": [[163, 184, 138, 44]],
+   "test": [[222, 42, 134, 40]],
+   "take": [[12, 180, 122, 38]],
+   "milk": [[180, 226, 246, 44]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "tem zäher Nu sprechent ettlich ma(n)",
+     "sol balsam also {test:bewarn} / wer in vorn",
+     "an einen griffel tü vnd in an czu[?]nt",
+     "so brinn er / aber daz tüt ein cherebin",
+     "tem zaher auch Diascorides sp(ri)cht",
+     "{take:nem ma(n)} ez {balsam:balsams} einen tropffen",
+     "vnd tü in in {milk:gaissein milich} so ze",
+     "rinn er zehannt Vnd der balsam",
+     "vall ze podem Aber ez sind vil ding",
+     "die die milich renne(n)t Der balsam"
+    ],
+    "translation": "… (terebin)th resin. Now some say that balsam should be tested like this: if someone puts it on the tip of a stylus and lights it, it burns. But terebinth resin does that too. Dioscorides says: if one takes a drop of the balsam and puts it in goat’s milk, it curdles at once, and the balsam falls to the bottom. But there are many things that curdle milk. The balsam …"
+   }
+  ]
+ },
+ "heidelberg-cpg-300": {
+  "clip_size": [378, 555],
+  "words": {
+   "balsam": [[252, 290, 110, 42], [10, 330, 38, 26]],
+   "test": [[74, 66, 114, 36]],
+   "take": [[10, 296, 178, 34]],
+   "milk": [[160, 350, 186, 50]]
+  },
+  "parts": [
+   {
+    "label": "f. 270ra",
+    "lines": [
+     "zaher Nu sprechent et",
+     "lich man sulle balsam",
+     "also {test:bewern} Wer in vor",
+     "nan an einen griffel thů",
+     "Vnd in an zündet so",
+     "burnet er / Aber das důt"
+    ],
+    "translation": "… resin. Now some say that balsam should be tested like this: if someone puts it on the tip of a stylus and lights it, it burns. But"
+   },
+   {
+    "label": "f. 270rb",
+    "lines": [
+     "ein thorebinten zaher",
+     "nit Dyascorides sprichet",
+     "{take:neme man} des {balsam:balsam}",
+     "{balsam:+es} einen dropffen vnd",
+     "thü in in {milk:geiß milch}",
+     "So grinnet es zü hant",
+     "Vnd der balsam tropffe",
+     "vellet zü grunde Aber",
+     "es sint vil dinge die do",
+     "milch reinigent ¶ Der"
+    ],
+    "translation": "terebinth resin does not do that. Dioscorides says: if one takes a drop of the balsam and puts it in goat’s milk, it curdles at once and the drop of balsam falls to the bottom. But there are many things that clean milk (reinigent, where other copies have “curdle”). ¶ The …"
+   }
+  ]
+ },
+ "heidelberg-cpg-311": {
+  "clip_size": [895, 372],
+  "words": {
+   "balsam": [[446, 182, 160, 52]],
+   "test": [[200, 58, 150, 42]],
+   "take": [[244, 194, 100, 34]],
+   "milk": [[268, 230, 222, 54]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "therebinten zaher Man spricht man sol bal",
+     "sam alzo {test:bewern} wer ynne forn in ein griffel",
+     "thu vnd ine an zundet so brynnet er Aber",
+     "daz dut der therobinten zaher nit Dyascori",
+     "des spricht {take:Nem} des {balsam:balsams} ein zaher vn(d)",
+     "thu Jnne in {milk:geiß milche} so gerynnz sy zuha(n)t",
+     "vnd der balsam trophe vellet zu gründe",
+     "Aber es sin vil dinge die milch gerynnen"
+    ],
+    "translation": "… terebinth resin. It is said that balsam should be tested like this: if someone puts it on the tip of a stylus and lights it, it burns. But terebinth resin does not do that. Dioscorides says: take a drop of the balsam and put it in goat’s milk, and the milk curdles at once and the drop of balsam falls to the bottom. But there are many things that curdle milk."
+   }
+  ]
+ },
+ "munich-cgm-467": {
+  "clip_size": [943, 539],
+  "words": {
+   "balsam": [[676, 250, 248, 76]],
+   "test": [[533, 36, 244, 74]],
+   "take": [[326, 258, 230, 54]],
+   "milk": [[632, 308, 304, 94]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "sull den Balsam also {test:pewär(e)n} Wer",
+     "In vor an ein griffell tuet Vnd In an",
+     "dye sun(n)en secz so print er dyascori",
+     "des spricht {take:nem ma(n)} des {balsam:Balsams}",
+     "ein droffen Vnd tü In In {milk:gayß milich}",
+     "sy gerind zehand Vnd d(er) Balsam",
+     "dropff vall ze pod(e)n der Balsam"
+    ],
+    "translation": "… should test the balsam like this: if someone puts it on the tip of a stylus and sets it in the sun, it burns. Dioscorides says: if one takes a drop of the balsam and puts it in goat’s milk, the milk curdles at once and the drop of balsam falls to the bottom. The balsam …"
+   }
+  ]
+ },
+ "munich-cgm-415": {
+  "clip_size": [1292, 372],
+  "words": {
+   "balsam": [[1144, 180, 100, 56], [10, 266, 166, 56]],
+   "test": [[86, 84, 170, 50]],
+   "milk": [[634, 240, 222, 58]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "mit loriet Etleich lerer sprechent Daz man den balsam er",
+     "also {test:erchennt} ob er gantz od(er) gefällscht sei wann ist daz man",
+     "den selbe(n) legt in den griffelstich vn(d) tzunt daz an So print auch",
+     "zugleich(er)weis daz loriet Dyascorides spricht ist daz man {balsam:Opo}",
+     "{balsam:+balsamus} aine(n) troppfen legt in {milk:gaiz milch} di milch gerinnitt",
+     "vn(d) der balsam vellt zu podem Aber ez sint anderr gerinnung[?]"
+    ],
+    "translation": "… with larch resin (loriet). Some teachers say that one recognises whether balsam is pure or adulterated like this: if one puts it on the point of a stylus and lights it. But larch resin burns in the same way. Dioscorides says: if one puts a drop of opobalsam in goat’s milk, the milk curdles and the balsam falls to the bottom. But there are other … that curdle …"
+   }
+  ]
+ },
+ "munich-cgm-332": {
+  "clip_size": [1300, 442],
+  "words": {
+   "balsam": [[358, 312, 200, 72]],
+   "test": [[890, 90, 216, 56]],
+   "take": [[510, 168, 150, 64]],
+   "milk": [[370, 232, 260, 70]]
+  },
+  "parts": [
+   {
+    "label": "Upper lines",
+    "lines": [
+     "¶ Welt ir aber wissen Wie ir In sült erchenne(n) daz ir nicht",
+     "mügt betrogen werden vnd wie ir In {test:versüchen} sült pis"
+    ],
+    "translation": "¶ But if you want to know how to recognise it, so that you cannot be deceived, and how to test it to …"
+   },
+   {
+    "label": "Further down",
+    "lines": [
+     "ist ain güt zaichen ¶ {take:Nempt} ainen silbrein chöph oder",
+     "ain pechk vol {milk:gaizz milich} Vnd rürt sey vast Vnd tüt",
+     "ainen trophen {balsam:Balsams} dar In ist er güt so gerint die",
+     "milich allzehant ¶ Nempt ainen trophen Balsams Vnd"
+    ],
+    "translation": "… is a good sign. ¶ Take a silver cup or a basin full of goat’s milk and stir it hard and put a drop of balsam in it. If it is good, the milk curdles at once. ¶ Take a drop of balsam and …"
+   }
+  ]
+ },
+ "dresden-slub-f-184b": {
+  "clip_size": [665, 313],
+  "words": {
+   "balsam": [[427, 184, 142, 46]],
+   "test": [[134, 2, 122, 50]],
+   "take": [[209, 104, 112, 44]],
+   "milk": [[282, 144, 164, 50]]
+  },
+  "parts": [
+   {
+    "label": "f. 37r",
+    "lines": [
+     "Wie ir In {test:v(er)süchen} sült. Hüntz auf daz recht",
+     "ort · Daz wil ich euch sagen Ir sült wizze(n)"
+    ],
+    "translation": "How you should test it, right to the end, I will tell you. You must know …"
+   },
+   {
+    "label": "f. 37v",
+    "lines": [
+     "güt zaich(e)n · {take:Nempt} ainen silb(er)en koph",
+     "od(er) ain pech(er) vol {milk:gaysmilich} vnd rürt sy",
+     "vast · Vnd tüt aine(n) trophen {balsam:Balsamz} dar",
+     "ein ist er güt · So rint die milich allze",
+     "hant · Od(er) nempt aine(n) trophen Balsamz"
+    ],
+    "translation": "… good sign. Take a silver bowl or a cup full of goat’s milk and stir it hard. And put a drop of balsam in it. If it is good, the milk curdles at once. Or take a drop of balsam …"
+   }
+  ]
+ },
+ "heidelberg-cpg-806": {
+  "clip_size": [548, 441],
+  "words": {
+   "balsam": [[256, 292, 172, 62]],
+   "test": [[352, 12, 184, 52]],
+   "take": [[338, 126, 138, 44]],
+   "milk": [[146, 208, 228, 58]]
+  },
+  "parts": [
+   {
+    "label": "Upper lines",
+    "lines": [
+     "vnd wie man Jn {test:versuchen}",
+     "sol vntz auff daz letzt ort"
+    ],
+    "translation": "and how one should test it to the very end"
+   },
+   {
+    "label": "Further down",
+    "lines": [
+     "Jn ein haiße glut {take:nempt}",
+     "ein silbren kopff oder ein peck",
+     "voller {milk:gaiß milich} vnd",
+     "Rürt sie vast vnd thut",
+     "ein tropffen {balsam:Balsams} dor",
+     "ein ist er güt so gerint",
+     "die milich vnd rurt sie"
+    ],
+    "translation": "… in hot embers. Take a silver bowl or a basin full of goat’s milk and stir it hard and put a drop of balsam in it. If it is good, the milk curdles, and stir it …"
+   }
+  ]
+ },
+ "munich-cgm-594": {
+  "clip_size": [1220, 369],
+  "words": {
+   "balsam": [[558, 246, 142, 66]],
+   "test": [[945, 52, 156, 62]],
+   "take": [[1024, 142, 128, 60]],
+   "milk": [[712, 198, 226, 62]]
+  },
+  "parts": [
+   {
+    "label": "Upper lines",
+    "lines": [
+     "er nichtz mer wertt wolt ir aber wissen wie ma(n) in süll erche(n)nen",
+     "dar an ir nicht betrog(e)n mügt werd(e)n vnd wie ir in {test:v(er)süchen} süllt"
+    ],
+    "translation": "it is worth nothing any more. But if you want to know how one should recognise it, so that you cannot be deceived in it, and how you should test it …"
+   },
+   {
+    "label": "Further down",
+    "lines": [
+     "gen dem feür prennt der Balsam daz ist ein gütt zaychen {take:Nempt}",
+     "eine(n) silbrein kopff oder ein pecher vol {milk:gaysmillich} vnd rürtt",
+     "si vast vnd tüt eine(n) troppffen {balsam:balsams} dar ein ist er gütt so rintt",
+     "dy millich all zů hantt Oder nempt eine(n) troppffen balsams vnd"
+    ],
+    "translation": "… towards the fire. If the balsam burns, that is a good sign. Take a silver bowl or a cup full of goat’s milk and stir it hard and put a drop of balsam in it. If it is good, the milk curdles at once. Or take a drop of balsam and …"
+   }
+  ]
+ },
+ "gottingen-sub-4-cod-ms-histor-823": {
+  "clip_size": [870, 725],
+  "words": {
+   "balsam": [[44, 550, 216, 66]],
+   "test": [[266, 58, 228, 54]],
+   "take": [[302, 298, 182, 58]],
+   "milk": [[722, 372, 112, 64], [46, 418, 362, 72]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "anders damit man rechten",
+     "Balsam {test:bewärt} Nym ain",
+     "wenig Balsam an ein messer",
+     "vnd habs gegen dem fewre",
+     "prynnt er das ist ain guet",
+     "zaichen {take:Nembt} ain Silbrey(n)",
+     "koph oder ain peckh vol {milk:gay}",
+     "{milk:+seiner milich} vnd rüert sy",
+     "vasst vnd tüt ain tropfen",
+     "{balsam:Balsams} darein ist er guet",
+     "so gerynnt die milich alze",
+     "hand Oder nembt ain trop"
+    ],
+    "translation": "(An)other way to test real balsam: take a little balsam on a knife and hold it towards the fire. If it burns, that is a good sign. Take a silver bowl or a basin full of goat’s milk and stir it hard and put a drop of balsam in it. If it is good, the milk curdles at once. Or take a dro(p) …"
+   }
+  ]
+ },
+ "heidelberg-cpg-216": {
+  "clip_size": [880, 360],
+  "words": {
+   "balsam": [[199, 211, 170, 62]],
+   "test": [[18, 305, 150, 46]],
+   "take": [[778, 0, 94, 56]],
+   "milk": [[4, 106, 224, 80]]
+  },
+  "parts": [
+   {
+    "label": "f. 55r",
+    "lines": [
+     "Verbrint der balsam so ist er gerecht {take:Nim}",
+     "ein silberin schal oder ein silberin becher vol",
+     "{milk:gaiß milch} vnd rür sie vast vnd tů einen"
+    ],
+    "translation": "If the balsam burns, it is genuine. Take a silver bowl or a silver cup full of goat’s milk, stir it hard and put a"
+   },
+   {
+    "label": "f. 55v",
+    "lines": [
+     "tropffen {balsam:balsams} dorin ist er gůt so ge",
+     "rinnt die milch zů stund vnd mit dem",
+     "{test:bewert} man den balsame (et)c(etera) von dem"
+    ],
+    "translation": "drop of balsam in it. If it is good, the milk curdles at once. And with that one tests the balsam, etc. (In red, the start of the next heading:) Of the …"
+   }
+  ]
+ },
+ "munich-cgm-329": {
+  "clip_size": [855, 762],
+  "words": {
+   "balsam": [[240, 340, 246, 84]],
+   "test": [[24, 112, 256, 76]],
+   "milk": [[656, 320, 132, 88], [40, 430, 162, 76]]
+  },
+  "parts": [
+   {
+    "label": "Upper lines",
+    "lines": [
+     "wie ir den Rechte(n) Balsame(n)",
+     "{test:erchenne(n)} müge(n)t angendes da"
+    ],
+    "translation": "how you can recognise the real balsam. First of all, …"
+   },
+   {
+    "label": "Further down",
+    "lines": [
+     "daz er recht ist Auch d(er) ain",
+     "wenig {balsam:balsame(n)} in ain {milk:gais}",
+     "{milk:+milch} tüt in ain schal ist er",
+     "gerecht balsame(n) die milch en",
+     "phächt recht als wär si gelup",
+     "pet kese daraus zu machen"
+    ],
+    "translation": "… that it is genuine. Also, if someone puts a little balsam in goat’s milk in a bowl, and it is genuine balsam, the milk sets just as if rennet had been added to make cheese from it."
+   }
+  ]
+ },
+ "munich-cgm-593": {
+  "clip_size": [763, 947],
+  "words": {
+   "balsam": [[302, 428, 202, 84]],
+   "test": [[340, 164, 320, 72]],
+   "milk": [[58, 524, 346, 80]]
+  },
+  "parts": [
+   {
+    "label": "f. 27v",
+    "lines": [
+     "Hie wil ich uch lere(n)",
+     "wie man den rechte(n)",
+     "Balsam {test:erkennen}",
+     "sol Deß ersten"
+    ],
+    "translation": "Here I will teach you how to recognise the real balsam. First …"
+   },
+   {
+    "label": "f. 28r",
+    "lines": [
+     "recht Ouch der ein",
+     "wenig {balsam:Balsa(m)} Jnne",
+     "{milk:gaißmilich} tüt On",
+     "ein schalen ist er",
+     "gerecht so empfaht",
+     "die milich das sy",
+     "gerint Ouch der"
+    ],
+    "translation": "(ge)nuine. Also, if someone puts a little balsam in goat’s milk in a bowl and it is genuine, the milk sets so that it curdles. Also, if someone …"
+   }
+  ]
+ },
+ "munich-cgm-693": {
+  "clip_size": [835, 454],
+  "words": {
+   "balsam": [[437, 340, 158, 70]],
+   "test": [[460, 56, 162, 72]],
+   "take": [[6, 204, 144, 62]],
+   "milk": [[246, 270, 198, 74]]
+  },
+  "parts": [
+   {
+    "label": "Upper lines",
+    "lines": [
+     "balsam sült erkennen das ir nicht betroge(n)",
+     "werdent vnd wie ir in {test:v(er)sůchen} sült huntz",
+     "auf das letzst ort das wil ich eüch sagen"
+    ],
+    "translation": "… should recognise balsam, so that you are not deceived, and how you should test it to the very end, that I will tell you."
+   },
+   {
+    "label": "Further down",
+    "lines": [
+     "{take:Nempt} ainen silbrin kopf oder ainen hiltzin",
+     "pecher voller {milk:gaismillich} vnd rürt sy vast",
+     "vnd tůnt ainen tropffen {balsam:balsams} dar ein",
+     "ist er gůt so geri(n)net die millich zehand"
+    ],
+    "translation": "Take a silver bowl or a wooden cup full of goat’s milk and stir it hard and put a drop of balsam in it. If it is good, the milk curdles at once."
+   }
+  ]
+ },
+ "heidelberg-cpg-65": {
+  "clip_size": [456, 612],
+  "words": {
+   "balsam": [[236, 276, 184, 56]],
+   "test": [[126, 146, 194, 56]],
+   "milk": [[80, 318, 214, 58]]
+  },
+  "parts": [
+   {
+    "label": "f. 33vb",
+    "lines": [
+     "hande wise Do von wil",
+     "ich uch sagen wie ir",
+     "den rehten balsame(n) mo",
+     "gent {test:herkenne(n)} ane"
+    ],
+    "translation": "… ways. So I will tell you how you can recognise the real balsam. First …"
+   },
+   {
+    "label": "f. 34ra",
+    "lines": [
+     "er gereht ist Auch der",
+     "ein wenig {balsam:balsamen}",
+     "in {milk:geiß milch} tut in",
+     "ein schale / ist es reht(er)",
+     "balsame die milch em",
+     "phahet reht als der",
+     "sie gelippet hette kese",
+     "dar vß zu machende"
+    ],
+    "translation": "it is genuine. Also, if someone puts a little balsam in goat’s milk in a bowl, and it is real balsam, the milk sets just as if someone had added rennet to make cheese from it."
+   }
+  ]
+ },
+ "heidelberg-cpg-138": {
+  "clip_size": [885, 190],
+  "words": {
+   "balsam": [[618, 10, 120, 42]],
+   "milk": [[796, 8, 72, 50], [16, 54, 176, 48]]
+  },
+  "parts": [
+   {
+    "label": "",
+    "lines": [
+     "er gerecht ist Auch wer ein wenig {balsam:balsam} Jn {milk:geis}",
+     "{milk:+sin milch} thut in ein schale ist eß recht balsam",
+     "die milich die enpfahet recht als der sie gelebet",
+     "hette keße dar vß zu machen Auch der eynnen[?]"
+    ],
+    "translation": "it is genuine. Also, if someone puts a little balsam in goat’s milk in a bowl, and it is real balsam, the milk sets just as if someone had added rennet to make cheese from it. Also, if someone a …"
+   }
+  ]
+ },
+ "gottingen-sub-8-cod-ms-hist-823b": {
+  "clip_size": [866, 456],
+  "words": {
+   "balsam": [[12, 237, 138, 47]],
+   "test": [[8, 70, 162, 50]],
+   "take": [[426, 186, 135, 43]],
+   "milk": [[268, 290, 290, 60]]
+  },
+  "parts": [
+   {
+    "label": "Lines 2–4",
+    "lines": [
+     "op dat gi wilt ic sal · v · togen hoe dat gi se",
+     "{test:proeuen} moget en(de) onderke(n)ne(n) op dat gi va(n) he(m)",
+     "niet bedrege(n) en wordt Gij sult wete(n) dat"
+    ],
+    "translation": "if you wish, I shall show you how you can test and recognise it, so that you are not deceived by them. You must know that …"
+   },
+   {
+    "label": "Lines 15–19",
+    "lines": [
+     "ken dat sij goet is Ite(m) {take:neemt} oic een luttel",
+     "{balsam:balsum} en(de) doetse in een scuttel of in een scale",
+     "mit een luttel {milk:geytens melxs} en(de) is die balsu(m)",
+     "goet · dat geyten melc sel staphant re(n)ne(n) en(de)",
+     "zuer warde(n) en(de) dicke Ite(m) doet een droppel bal"
+    ],
+    "translation": "(a si)gn that it is good. Also take a little balsam and put it in a dish or in a bowl with a little goat’s milk, and if the balsam is good, that goat’s milk will curdle at once and turn sour and thick. Also put a drop of bal(sam) …"
+   }
+  ]
+ },
+ "leiden-ub-bpl-1983": {
+  "clip_size": [1145, 449],
+  "words": {
+   "balsam": [[946, 198, 176, 52]],
+   "test": [[768, 58, 166, 50]],
+   "take": [[548, 200, 146, 44]],
+   "milk": [[990, 248, 92, 58], [24, 310, 250, 56]]
+  },
+  "parts": [
+   {
+    "label": "f. 23r",
+    "lines": [
+     "ene anderworue vnde dey is noch quader M[?]er",
+     "ich wil yu seggen wo dat men ene {test:prouen} sal vn(d)",
+     "vnderkennen Gy sollen wetten dat dey naturlike"
+    ],
+    "translation": "… it again, and that one is worse still. But I will tell you how one should test and recognise it. You must know that the natural …"
+   },
+   {
+    "label": "f. 23v",
+    "lines": [
+     "bernet so is hey gud Efte {take:nemet} ey(n) weynich {balsam:balsame(n)}",
+     "vnde dot ene in eyne schotelen myt ey(n) luttinck {milk:tze}",
+     "{milk:+gen mellick} is dat sake dat dey balsamen is gud",
+     "dey mellick dey sal to hantes rynnen vnde dicke",
+     "werden Efte doit eyn luttynck balsamen in clar"
+    ],
+    "translation": "(if it) burns, it is good. Or take a little balsam and put it in a dish with a little goat’s milk. If the balsam is good, the milk will curdle at once and turn thick. Or put a little balsam in clear …"
+   }
+  ]
+ },
+ "marburg-ub-ms-76": {
+  "clip_size": [1165, 410],
+  "words": {
+   "balsam": [[276, 208, 186, 50]],
+   "test": [[362, 50, 158, 50]],
+   "take": [[860, 168, 220, 42]],
+   "milk": [[636, 262, 304, 54]]
+  },
+  "parts": [
+   {
+    "label": "f. 16v",
+    "lines": [
+     "her noch erger ¶ Sunder ich sal euch wysen vnd eyn vor",
+     "steen gebe(n) wy ir {test:Prüuen} vnd erkennen moget den balsa(m)",
+     "Ir sullet wissen das der ¶ das ir nicht werdet betroge(n)"
+    ],
+    "translation": "it is even worse. But I shall show you and explain how you can test and recognise the balsam, (end of the last line, after the sign ¶:) so that you are not deceived. You must know that the …"
+   },
+   {
+    "label": "f. 17r",
+    "lines": [
+     "füer burnet her so ist her gut ¶ Vortmer {take:man neme}",
+     "eyn wenynk {balsam:Balsames} vnd thu in Jn eyne schussele adir",
+     "in eyne schale mit ey(n) wintzink {milk:tzegener mylch} vnd ry(n)net",
+     "dy milch tzuhant vnd wirt dicke vnd süer so ist d(er) balsam",
+     "gut ¶ Vortmer ma(n) thu in eyne schale adir in ey(n) reyne"
+    ],
+    "translation": "… fire. If it burns, it is good. ¶ Next, take a little balsam and put it in a dish or in a bowl with a little goat’s milk, and if the milk curdles at once and turns thick and sour, the balsam is good. ¶ Next, put in a bowl or in a clean …"
+   }
+  ]
+ }
+}
