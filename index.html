@@ -127,7 +127,7 @@ function card(r){
  const url=/^https?:\/\//.test(r.url)?r.url:'';
  const sub=[r.shelfmark&&r.text!==r.family?r.text:'',r.date||'date not entered',r.language+(r.dialect?', '+r.dialect:r.language=='German'&&r.type=='manuscript'?', dialect not entered':'')].filter(Boolean).map(esc).join(' · ');
  const src=esc((window.CLIPS||{})[r.clip]||r.clip);
- const info=`${r.notes?`<div class="meta">${esc(r.notes)}.</div>`:''}<div class="st">${ST[r.status]||''}. ${r.human_checked?'Checked by '+esc(r.human_checked)+'.':'Not yet checked by a person.'} Found through: ${esc(r.found_by)}.</div><div class="act">${url?`<a href="${esc(url)}">See the source</a>`:''}<a href="${esc(issue(r))}">Suggest a correction</a></div>`;
+ const info=`${r.notes?`<div class="meta">${esc(r.notes)}.</div>`:''}<div class="st">${(ST[r.status]||'').replace('Read ',r.status!='forum'&&/Claude/.test(r.found_by)?'Read by Claude ':'Read ')}. ${r.human_checked?'Checked by '+esc(r.human_checked)+'.':'Not yet checked by a person.'} Found through: ${esc(r.found_by)}.</div><div class="act">${url?`<a href="${esc(url)}">See the source</a>`:''}<a href="${esc(issue(r))}">Suggest a correction</a></div>`;
  const head=`<h3>${esc(name(r))}${r.folio?', '+esc(r.folio):''}</h3><div class="meta">${sub}</div>`;
  const fig=r.clip?`<figure><a href="${esc(url||r.clip)}"><img class="clip" loading="lazy" src="${src}" alt="The passage in ${esc(name(r))}"></a><figcaption>${esc(r.clip_rights)}</figcaption></figure>`:'';
  const p=P[r.id];

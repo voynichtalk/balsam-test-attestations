@@ -37,7 +37,7 @@ All entries are in `data/attestations.csv`. Open a pull request against `main`. 
 | `human_checked` | Name of the person who compared the reading with the page. Never filled in by an AI |
 | `url` | Link to the page or manuscript |
 | `clip`, `clip_rights` | Only for images the library marks as free to reuse |
-| `found_by`, `notes` | How the entry was found (a name, a thread or a type of search), and remarks |
+| `found_by`, `notes` | How the entry was found (a name, a thread or a type of search), and remarks. If AI found, transcribed or checked it, name the model |
 
 ## Transcriptions, translations and word cut-outs
 
