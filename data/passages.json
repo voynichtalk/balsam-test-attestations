@@ -331,16 +331,20 @@
   ]
  },
  "munich-cgm-415": {
-  "clip_size": [1292, 372],
+  "clip_size": [1292, 542],
   "words": {
-   "balsam": [[1144, 180, 100, 56], [10, 266, 166, 56]],
-   "test": [[86, 84, 170, 50]],
-   "milk": [[634, 240, 222, 58]]
+   "balsam": [[1144, 350, 100, 56], [10, 436, 166, 56]],
+   "test": [[86, 254, 170, 50]],
+   "take": [[986, 62, 160, 62]],
+   "milk": [[634, 410, 222, 58]]
   },
   "parts": [
    {
     "label": "",
     "lines": [
+     "di gleichnüss Etleich nemen den saff der limoni · i · limu(n)celli",
+     "od(er) d(er) cyter plett(er) vn(d) mischent daz czu loriet vn(d) {take:nympt} saffran",
+     "dartzu d(er) do orientalis haizt Etleich mischent nardi(n)[?] öl",
      "mit loriet Etleich lerer sprechent Daz man den balsam er",
      "also {test:erchennt} ob er gantz od(er) gefällscht sei wann ist daz man",
      "den selbe(n) legt in den griffelstich vn(d) tzunt daz an So print auch",
@@ -348,7 +352,7 @@
      "{balsam:+balsamus} aine(n) troppfen legt in {milk:gaiz milch} di milch gerinnitt",
      "vn(d) der balsam vellt zu podem Aber ez sint anderr gerinnung[?]"
     ],
-    "translation": "… with larch resin (loriet). Some teachers say that one recognises whether balsam is pure or adulterated like this: if one puts it on the point of a stylus and lights it. But larch resin burns in the same way. Dioscorides says: if one puts a drop of opobalsam in goat’s milk, the milk curdles and the balsam falls to the bottom. But there are other … that curdle …"
+    "translation": "… the likeness. Some take the juice of lemons, that is limuncelli, or of citron leaves, and mix it with larch resin (loriet), and one adds saffron, the kind called orientalis. Some mix nard oil with larch resin. Some teachers say that one recognises whether balsam is pure or adulterated like this: if one puts it on the point of a stylus and lights it. But larch resin burns in the same way. Dioscorides says: if one puts a drop of opobalsam in goat’s milk, the milk curdles and the balsam falls to the bottom. But there are other … that curdle …"
    }
   ]
  },
@@ -417,13 +421,13 @@
     "label": "",
     "lines": [
      "gefelscht Jr sult ir wissen wen ir den balsam {test:p(ro)birn}",
-     "welt / so nempt ein tropphen balsam in dy hant vnd",
+     "welt / {take:so nempt} ein tropphen balsam in dy hant vnd",
      "halt dy hant ken der son / ist er gut / so mügt ir dy hitz",
      "von d(er) son nicht erleyden noch dy hant stil halden / wen",
      "euch dünckt ir hilt sy ken eyner haissen glut Nempt",
      "eyn tropphen wass(er)s auff ein mess(er) vnd halt das mess(er)",
      "ken eyne(n) fewer / print der balsam so ist es ein gut czey",
-     "chen {take:Nempt} ein silbrin koph ader ein pecher voller",
+     "chen Nempt ein silbrin koph ader ein pecher voller",
      "{milk:gayss milch} vnd rürt sy vast vnd tut ein tropphen {balsam:bal}",
      "{balsam:+sams} dor ein ist er gut so gerynnet dy milch alczuha(n)t",
      "Ader nempt ein tropphen balsams in eyn pecken vol"
@@ -547,7 +551,7 @@
   "words": {
    "balsam": [[44, 550, 216, 66]],
    "test": [[266, 58, 228, 54]],
-   "take": [[302, 298, 182, 58]],
+   "take": [[516, 62, 150, 58]],
    "milk": [[722, 372, 112, 64], [46, 418, 362, 72]]
   },
   "parts": [
@@ -555,11 +559,11 @@
     "label": "",
     "lines": [
      "anders damit man rechten",
-     "Balsam {test:bewärt} Nym ain",
+     "Balsam {test:bewärt} {take:Nym} ain",
      "wenig Balsam an ein messer",
      "vnd habs gegen dem fewre",
      "prynnt er das ist ain guet",
-     "zaichen {take:Nembt} ain Silbrey(n)",
+     "zaichen Nembt ain Silbrey(n)",
      "koph oder ain peckh vol {milk:gay}",
      "{milk:+seiner milich} vnd rüert sy",
      "vasst vnd tüt ain tropfen",
@@ -655,15 +659,25 @@
   ]
  },
  "munich-cgm-329": {
-  "clip_size": [855, 762],
+  "clip_size": [870, 1038],
   "words": {
-   "balsam": [[240, 340, 246, 84]],
-   "test": [[24, 112, 256, 76]],
-   "milk": [[656, 320, 132, 88], [40, 430, 162, 76]]
+   "balsam": [[240, 616, 246, 84]],
+   "test": [[24, 388, 256, 76]],
+   "take": [[281, 112, 58, 88], [346, 84, 212, 84]],
+   "milk": [[656, 596, 132, 88], [40, 706, 162, 76]]
   },
   "parts": [
    {
-    "label": "Upper lines",
+    "label": "Left column, on how balsam is faked",
+    "lines": [
+     "vnd daz ma(n) ab sneidt od(er) abvelt",
+     "vnd davo(n) {take:so} {take:nimet} daz oley de(n)",
+     "geschmack vo(n) de(m) balsame(n) vnd"
+    ],
+    "translation": "and what is cut off or falls off, and from that the oil then takes on the flavour of the balsam, and …"
+   },
+   {
+    "label": "Right column, upper lines",
     "lines": [
      "wie ir den Rechte(n) Balsame(n)",
      "{test:erchenne(n)} müge(n)t angendes da"
@@ -671,7 +685,7 @@
     "translation": "how you can recognise the real balsam. First of all, …"
    },
    {
-    "label": "Further down",
+    "label": "Right column, further down",
     "lines": [
      "daz er recht ist Auch d(er) ain",
      "wenig {balsam:balsame(n)} in ain {milk:gais}",
@@ -685,11 +699,12 @@
   ]
  },
  "munich-cgm-593": {
-  "clip_size": [763, 947],
+  "clip_size": [763, 1196],
   "words": {
-   "balsam": [[302, 428, 202, 84]],
+   "balsam": [[302, 677, 202, 84]],
    "test": [[340, 164, 320, 72]],
-   "milk": [[58, 524, 346, 80]]
+   "take": [[34, 520, 214, 54]],
+   "milk": [[58, 773, 346, 80]]
   },
   "parts": [
    {
@@ -701,6 +716,15 @@
      "sol Deß ersten"
     ],
     "translation": "Here I will teach you how to recognise the real balsam. First …"
+   },
+   {
+    "label": "f. 27v, further down",
+    "lines": [
+     "gerecht Ouch der",
+     "ein wenig Balsa(m)",
+     "{take:neme} Jn die hand"
+    ],
+    "translation": "… genuine. Also, if someone takes a little balsam in the hand …"
    },
    {
     "label": "f. 28r",
@@ -748,11 +772,12 @@
   ]
  },
  "heidelberg-cpg-65": {
-  "clip_size": [456, 612],
+  "clip_size": [456, 941],
   "words": {
-   "balsam": [[236, 276, 184, 56]],
+   "balsam": [[236, 605, 184, 56]],
    "test": [[126, 146, 194, 56]],
-   "milk": [[80, 318, 214, 58]]
+   "take": [[196, 310, 140, 44]],
+   "milk": [[80, 647, 214, 58]]
   },
   "parts": [
    {
@@ -768,6 +793,13 @@
    {
     "label": "f. 34ra",
     "lines": [
+     "Auch der vff eins mes",
+     "sers spitze eine(n) tropfe(n)",
+     "balsame(n) {take:nimet} vnd",
+     "es an ein füre heltet",
+     "od(er) gegen dem füre / bre(n)",
+     "net denne d(er) balsame",
+     "daz ist ein zeichen daz",
      "er gereht ist Auch der",
      "ein wenig {balsam:balsamen}",
      "in {milk:geiß milch} tut in",
@@ -777,26 +809,30 @@
      "sie gelippet hette kese",
      "dar vß zu machende"
     ],
-    "translation": "it is genuine. Also, if someone puts a little balsam in goat’s milk in a bowl, and it is real balsam, the milk sets just as if someone had added rennet to make cheese from it."
+    "translation": "Also, if someone takes a drop of balsam on the tip of a knife and holds it to a fire, or towards the fire, and the balsam then burns, that is a sign that it is genuine. Also, if someone puts a little balsam in goat’s milk in a bowl, and it is real balsam, the milk sets just as if someone had added rennet to make cheese from it."
    }
   ]
  },
  "heidelberg-cpg-138": {
-  "clip_size": [885, 190],
+  "clip_size": [885, 315],
   "words": {
-   "balsam": [[618, 10, 120, 42]],
-   "milk": [[796, 8, 72, 50], [16, 54, 176, 48]]
+   "balsam": [[618, 135, 120, 42]],
+   "take": [[718, 4, 128, 48]],
+   "milk": [[796, 133, 72, 50], [16, 179, 176, 48]]
   },
   "parts": [
    {
     "label": "",
     "lines": [
+     "eynes messers spitz eynem tropffen balsam {take:ny(m)met}",
+     "vnd es an ein fuwer heltet oder gegen dem fure",
+     "bry(n)net dan der balsam daz ist ein zeichen das",
      "er gerecht ist Auch wer ein wenig {balsam:balsam} Jn {milk:geis}",
      "{milk:+sin milch} thut in ein schale ist eß recht balsam",
      "die milich die enpfahet recht als der sie gelebet",
      "hette keße dar vß zu machen Auch der eynnen[?]"
     ],
-    "translation": "it is genuine. Also, if someone puts a little balsam in goat’s milk in a bowl, and it is real balsam, the milk sets just as if someone had added rennet to make cheese from it. Also, if someone a …"
+    "translation": "… (if someone) takes a drop of balsam on the tip of a knife and holds it to a fire, or towards the fire, and the balsam then burns, that is a sign that it is genuine. Also, if someone puts a little balsam in goat’s milk in a bowl, and it is real balsam, the milk sets just as if someone had added rennet to make cheese from it. Also, if someone a …"
    }
   ]
  },

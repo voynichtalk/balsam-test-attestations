@@ -51,7 +51,8 @@ An entry can have a passage in `data/passages.json`, stored under its `id`: tran
 
 - **Lines:** everything visible in the clip, letter by letter, one item per line of the manuscript. Expand abbreviations in round brackets and put [?] after a doubtful letter. Long s is written as s. A small e above a vowel is written ä, ö or ü, a small o above u as ů.
 - **Lines cut through** at the edge of a clip are left out.
-- **Key words:** mark each one once, as `{balsam:…}`, `{test:…}`, `{take:…}` or `{milk:…}`. Choose the words of the goat's milk test itself where there is a choice.
+- **Key words:** mark each one once, as `{balsam:…}`, `{test:…}`, `{take:…}` or `{milk:…}`. Choose the words of the goat's milk test itself where there is a choice. `take` is the exception, see below.
+- **`take`:** mark the form closest to *so nim* that the page has, even if it stands outside the milk test. First choice is *so* followed by a form of *nehmen* (*so nempt*), then the command *nim* or *nym*, then the form in the milk test, then any other form. If it stands outside the milk test, say where in `notes`.
 - **A phrase or word over two lines:** mark both pieces and give each its own box. If the second piece continues the same word, start it with `+`: `{balsam:bal}` and `{balsam:+sam}`.
 - **Missing words:** leave the category out. Never fill it from another copy.
 - **Translation:** English, close to the wording, for everything in the lines.

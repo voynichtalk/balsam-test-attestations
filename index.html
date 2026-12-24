@@ -134,19 +134,19 @@ function card(r){
  if(p){const part=(f,c)=>p.parts.map(x=>(x.label?`<div class="meta">${esc(x.label)}</div>`:'')+`<div class="read" lang="${c}">${f(x)}</div>`).join('');
   return `<article id="${esc(r.id)}"><div>${head}</div>${cuts(p,src)}<details><summary>${p.parts[0].label=='Excerpt'?'Excerpt and translation':'Full text and translation'}</summary><div class="full">${fig}<div class="tr"><h4>Transcription</h4>${part(x=>x.lines.map(line).join(''),'')}</div><div${r.clip?' class="wide"':''}><h4>English translation</h4>${part(x=>esc(x.translation),'en')}</div><div class="wide">${info}</div></div></details></article>`}
  return `<article id="${esc(r.id)}"${r.clip?' class="has"':''}><div>${head}<p class="read">${rd}</p>${info}</div>${fig}</article>`}
-// Relevance: how close the wording comes to "palsen", "probieren", "nim" and "gaismilch"
+// Relevance: how close the wording comes to "palsen", "probieren", "so nim" and "gaismilch"
 function score(r){
  const p=P[r.id],t=norm(r.reading.replace(/[()]/g,'')),k=c=>p?norm(words(p,c).replace(/[()]/g,'')):t,m=norm(r.milk_form.replace(/[()]/g,'')),v=r.test_verb.split('; ');
  return (/\bpalsen\b/.test(t)?4:/\bpals/.test(t+' '+k('balsam'))?3:0)
   +(v.includes('probieren')?3:v.includes('proeven')?1:0)
-  +(/\bn[iy]m\b/.test(k('take'))?1:0)
+  +(/\bso n[eiy]m/.test(k('take'))?2:0)+(/\b(so n[iy]m|n[iy]m\b)/.test(k('take'))?1:0)
   +(/^g[ae][iy][sz]+(l\[\?\])?m/.test(m)?2:/^g[ae][iy][sz]+ m/.test(m)?1:0)}
 function draw(){
  const q=norm($('q').value.trim()).split(/\s+/).filter(Boolean),f=$('fam').value,v=$('verb').value,c=$('clip').checked;
  const L=D.filter(r=>(!f||r.family==f)&&(!v||r.test_verb.split('; ').includes(v))&&(!c||r.clip)&&q.every(w=>r._s.includes(w)));
  $('n').textContent=L.length==D.length?'':L.length+' of '+D.length+' entries';
  if(!L.length){$('out').innerHTML='<p class="none">Nothing matches. Try fewer words, or press Reset.</p>';return}
- if($('ord').value=='rel'){const S=[...L].sort((a,b)=>b._r-a._r||!!b.clip-!!a.clip||(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>Most relevant first</h2><p>Copies whose wording comes closest to <i>palsen</i>, <i>probieren</i>, <i>nim</i> and <i>gaismilch</i> come first. This is only an indication: the exact position of a copy means little. These spellings are not typical, as most copies write <i>balsam</i>.</p>'+S.map(card).join('')+'</section>'}
+ if($('ord').value=='rel'){const S=[...L].sort((a,b)=>b._r-a._r||!!b.clip-!!a.clip||(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>Most relevant first</h2><p>Copies whose wording comes closest to <i>palsen</i>, <i>probieren</i>, <i>so nim</i> and <i>gaismilch</i> come first. “Take” shows the form closest to <i>so nim</i> on the same page, even if it stands outside the milk test. This is only an indication: the exact position of a copy means little. These spellings are not typical, as most copies write <i>balsam</i>.</p>'+S.map(card).join('')+'</section>'}
  else if($('ord').value=='date'){const S=[...L].sort((a,b)=>(+a.year_sort||9999)-(+b.year_sort||9999));$('out').innerHTML='<section><h2>By date</h2><p>Uncertain dates are placed at their estimated year. Entries without a date come last.</p>'+S.map(card).join('')+'</section>'}
  else $('out').innerHTML=Object.keys(INFO).map(k=>{const g=L.filter(r=>r.family==k);if(!g.length)return'';const[i,b,t]=INFO[k];return`<section><div class="br ${i}">${b}</div><h2>${k} (${g.length})</h2><p>${t}</p>${g.map(card).join('')}</section>`}).join('')}
 (async()=>{
