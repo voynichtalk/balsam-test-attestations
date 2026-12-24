@@ -41,7 +41,7 @@ All entries are in `data/attestations.csv`. Open a pull request against `main`. 
 
 ## Transcriptions, translations and word cut-outs
 
-Entries with a clip can have a passage in `data/passages.json`, stored under the `id` of the entry. The page builds the small word cut-outs from it, so there are no separate image files.
+An entry can have a passage in `data/passages.json`, stored under its `id`: transcription, translation and key words. If the entry has a clip, the page builds the small word cut-outs from it, so there are no separate image files. If the library does not allow reuse, leave out `clip_size` and `words`; the page then shows the key words as text. Use the label `Excerpt` if only a part of the passage could be read.
 
 | Field | Meaning |
 | --- | --- |

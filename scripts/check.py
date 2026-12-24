@@ -58,10 +58,12 @@ def check_passages(path=ROOT / "data/passages.json", csv_path=ROOT / "data/attes
         clips = {r["id"]: r["clip"] for r in csv.DictReader(f)}
     for id_, p in data.items():
         def bad(msg): errors.append(f"Passage {id_}: {msg}")
-        if not clips.get(id_): bad("there is no entry with this id and a clip"); continue
+        if id_ not in clips: bad("there is no entry with this id"); continue
         try:
-            if set(p) != {"clip_size", "words", "parts"}: bad("expected clip_size, words and parts"); continue
-            if (ROOT / clips[id_]).is_file() and jpeg_size(ROOT / clips[id_]) != p["clip_size"]:
+            clip = clips[id_]
+            want = {"clip_size", "words", "parts"} if clip else {"parts"}
+            if set(p) != want: bad("expected " + ", ".join(sorted(want)) + (" (the entry has a clip)" if clip else " (the entry has no clip)")); continue
+            if clip and (ROOT / clip).is_file() and jpeg_size(ROOT / clip) != p["clip_size"]:
                 bad("clip_size does not match the clip; if the clip was cut again, the word boxes must change too")
             found = {}
             for part in p["parts"]:
@@ -72,9 +74,10 @@ def check_passages(path=ROOT / "data/passages.json", csv_path=ROOT / "data/attes
                         found[cat] = found.get(cat, 0) + 1
                     if re.search(r"[{}]", re.sub(r"\{(\w+):([^{}]+)\}", "", line)): bad(f"unclosed or empty marking in: {line}")
             if not found: bad("no key word is marked")
-            for cat in sorted(set(found) | set(p["words"])):
+            for cat in sorted(set(found) | set(p.get("words", {}))):
                 if cat not in CATS: bad(f"unknown category '{cat}', expected one of: {', '.join(CATS)}")
-                if found.get(cat, 0) != len(p["words"].get(cat, [])): bad(f"'{cat}' is marked {found.get(cat, 0)} times in the transcription but has {len(p['words'].get(cat, []))} boxes")
+                if clip and found.get(cat, 0) != len(p["words"].get(cat, [])): bad(f"'{cat}' is marked {found.get(cat, 0)} times in the transcription but has {len(p['words'].get(cat, []))} boxes")
+            if not clip: continue
             W, H = p["clip_size"]
             for cat, boxes in p["words"].items():
                 for x, y, w, h in boxes:
