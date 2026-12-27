@@ -36,12 +36,12 @@ All entries are in `data/attestations.csv`. Open a pull request against `main`. 
 | `status` | `page` = read on an image, by a person or an AI; `text` = read in an edition or searchable text; `forum` = reported on the forum |
 | `human_checked` | Name of the person who compared the reading with the page. Never filled in by an AI |
 | `url` | Link to the page or manuscript |
-| `clip`, `clip_rights` | Only for images the library marks as free to reuse |
+| `clip`, `clip_rights` | The clip, and where the image comes from with the library's terms |
 | `found_by`, `notes` | How the entry was found (a name, a thread or a type of search), and remarks. If AI found, transcribed or checked it, name the model |
 
 ## Transcriptions, translations and word cut-outs
 
-An entry can have a passage in `data/passages.json`, stored under its `id`: transcription, translation and key words. If the entry has a clip, the page builds the small word cut-outs from it, so there are no separate image files. If the library does not allow reuse, leave out `clip_size` and `words`; the page then shows the key words as text. Use the label `Excerpt` if only a part of the passage could be read.
+An entry can have a passage in `data/passages.json`, stored under its `id`: transcription, translation and key words. If the entry has a clip, the page builds the small word cut-outs from it, so there are no separate image files. If there is no clip, leave out `clip_size` and `words`; the page then shows the key words as text. Use the label `Excerpt` if only a part of the passage could be read.
 
 | Field | Meaning |
 | --- | --- |

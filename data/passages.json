@@ -993,5 +993,105 @@
     "translation": "Second, Dioscorides, Galen, Avicenna, Serapion, Pliny, Michael Scot, (On) the Properties of Things, Vincent’s Mirror of Nature and all other authors agree: a drop put in goat’s milk, or other milk, makes the milk curdle at once, as if someone had added rennet to make cheese, and the balsam falls to the bottom. Some also say that the milk curdles too when honey is mixed with the balsam. But one should not rely on this test alone without doing more tests, for there are many things that curdle."
    }
   ]
+ },
+ "wroclaw-m-1073": {
+  "clip_size": [1400, 978],
+  "words": {
+   "balsam": [[268, 799, 280, 74]],
+   "test": [[992, 231, 255, 99]],
+   "take": [[1054, 494, 268, 78]],
+   "milk": [[8, 689, 338, 103]]
+  },
+  "parts": [
+   {
+    "label": "f. 38r",
+    "lines": [
+     "wert ¶ Welt ir aber wissen wÿ ir In",
+     "schült erchenne(n) daz ir nicht mügt be",
+     "trogen werden Vnd wy yr in {test:v(er)süchen}",
+     "sült piz auf daz letzt ort Nü wisset daz"
+    ],
+    "translation": "… worth. ¶ But if you want to know how to recognise it, so that you cannot be deceived, and how to test it to the very last, now know that …"
+   },
+   {
+    "label": "f. 38v",
+    "lines": [
+     "balsam daz ist ain güt zaiche(n) ¶ {take:Nempt}",
+     "ainen silbrein Cophf oder ain peck vol",
+     "{milk:gaiz milch} Vnd rürt sy vast Vnd tüt aine(n)",
+     "trophen {balsam:balsams} dar In ist er güt so gerint",
+     "dy milch alczühant ¶ Nempt ainen trophen"
+    ],
+    "translation": "… balsam, that is a good sign. ¶ Take a silver cup or a basin full of goat’s milk and stir it hard and put a drop of balsam in it. If it is good, the milk curdles at once. ¶ Take a drop …"
+   }
+  ]
+ },
+ "michaelbeuern-man-cart-27": {
+  "clip_size": [918, 1103],
+  "words": {
+   "balsam": [[373, 834, 195, 85]],
+   "test": [[232, 345, 245, 115]],
+   "take": [[38, 507, 185, 92]],
+   "milk": [[505, 586, 275, 125]]
+  },
+  "parts": [
+   {
+    "label": "Leaf xxii recto, first column",
+    "lines": [
+     "nichtz wert wolt ir aber",
+     "wissen wie ir in sult er=",
+     "chennen daz ir nicht betro=",
+     "gen mügt werd(e)n vnd wie",
+     "ir in {test:v(er)süchen} sult vntz"
+    ],
+    "translation": "… worth nothing. But if you want to know how to recognise it, so that you cannot be deceived, and how to test it to …"
+   },
+   {
+    "label": "Leaf xxii recto, second column",
+    "lines": [
+     "{take:nempt} ein silberin chopf",
+     "od(er) ein pekch vol {milk:gaismilch}",
+     "vnd rürt sy vast vnd tüt"
+    ],
+    "translation": "… take a silver cup or a basin full of goat’s milk and stir it hard and put …"
+   },
+   {
+    "label": "Leaf xxii verso",
+    "lines": [
+     "ein tropfen {balsam:Balsam} dar Jnn",
+     "ist er gut so gerint dy milch",
+     "alzehant od(er) nempt eine(n)"
+    ],
+    "translation": "… a drop of balsam in it. If it is good, the milk curdles at once. Or take a …"
+   }
+  ]
+ },
+ "giessen-hs-992": {
+  "clip_size": [1500, 306],
+  "words": {
+   "balsam": [[866, 201, 160, 60]],
+   "test": [[706, 44, 165, 80]],
+   "take": [[336, 155, 170, 42]],
+   "milk": [[1268, 171, 178, 58]]
+  },
+  "parts": [
+   {
+    "label": "f. 63v",
+    "lines": [
+     "wert Wolt ir aber wissen wie ir in Erkennen sült daz iht nit[?]",
+     "betrogen werden vnd wie ir in {test:v(er)sůchen} sült vncz uff daz leczst ort"
+    ],
+    "translation": "… worth. But if you want to know how to recognise it, so that [you] are not deceived, and how to test it to the very last …"
+   },
+   {
+    "label": "f. 64r",
+    "lines": [
+     "ain gůt zaichen {take:nement} ainen silberin chopf oder ain peck vol {milk:gaismilch}",
+     "vnd rürt si vast durch ain ander vnd tüt dez {balsam:balsams} als vil als ain tropf",
+     "dar ein ist er gůt so gerint die milch allzehant oder neme(n)t aine(n) tropfen"
+    ],
+    "translation": "… a good sign. Take a silver cup or a basin full of goat’s milk and stir it hard together and put in as much of the balsam as one drop. If it is good, the milk curdles at once. Or take a drop …"
+   }
+  ]
  }
 }

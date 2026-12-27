@@ -13,7 +13,7 @@ Rules
 4. Say how you read it: on the page image, in searchable text, or only expected because the manuscript contains the same work. "Only expected" is not enough for a row in the data.
 5. Leave human_checked empty. Only a person who looked at the page may put their name there.
 6. Don't get around logins, paywalls or robot checks on library sites. Ask your user to open the page.
-7. Add a clip only if the library marks the image as free to reuse, and say so in clip_rights.
+7. Add a clip where you can. Say in clip_rights where the image comes from and what the library says about reuse.
 8. Check for duplicates first. The same manuscript can be written in several ways (Cgm 415 = BSB Cgm 415).
 9. Change only the rows you have evidence for. Don't reword, reorder or reformat the rest.
 

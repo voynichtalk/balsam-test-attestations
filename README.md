@@ -1,6 +1,6 @@
 # The goat's milk test for balsam
 
-Known attestations of a medieval test for genuine balsam: a drop of it makes goat's milk curdle. The list has transcriptions, links and, where reuse is allowed, clips of the passage.
+Known attestations of a medieval test for genuine balsam: a drop of it makes goat's milk curdle. The list has transcriptions, links and clips of the passage.
 
 - **The page:** `index.html`, which reads `data/attestations.csv`
 - **Contribute:** see [CONTRIBUTING.md](CONTRIBUTING.md)
@@ -8,7 +8,7 @@ Known attestations of a medieval test for genuine balsam: a drop of it makes goa
 
 The list started in the [Voynich Ninja thread](https://www.voynich.ninja/thread-6450.html). Most other entries were found and transcribed by AI search (Claude) and still need to be checked by a person.
 
-Each library's own terms apply to its images. The clips here come from images marked as public domain or free to reuse, as noted in `clip_rights`.
+Each library's own terms apply to its images. `clip_rights` notes the source and terms of each clip.
 
 ## Licence
 
